@@ -111,6 +111,24 @@
       "cover": "kg-v2/covers/g-6d786134746c34622d6d7676716f6533397a3263.jpg",
       "path": "kg-v2/games/g-6d786134746c34622d6d7676716f6533397a3263.html",
       "bytes": 5561724
+    },
+    {
+      "id": "mxcowxrd-58t4ukixt5d",
+      "title": "Bong bóng Nhân đức",
+      "ver": "",
+      "cats": [
+        "Game tương tác"
+      ],
+      "tags": [
+        "Nhân bản – Kỹ năng sống",
+        "Tìm kho báu",
+        "Vận động – Phản xạ"
+      ],
+      "description": "",
+      "fileName": "Bong bóng Nhân đức.html",
+      "cover": "",
+      "path": "kg-v2/games/g-6d78636f777872642d35387434756b6978743564.html",
+      "bytes": 5766277
     }
   ],
   "files": [
@@ -146,6 +164,7 @@
     "kg-v2/covers/g-6d786134746562742d703079723564356e71.jpg",
     "kg-v2/games/g-6d786134746c34622d6d7676716f6533397a3263.html",
     "kg-v2/covers/g-6d786134746c34622d6d7676716f6533397a3263.jpg",
+    "kg-v2/games/g-6d78636f777872642d35387434756b6978743564.html",
     "kg-v2/assets/background.mp3"
   ]
 }
