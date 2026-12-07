@@ -129,6 +129,23 @@
       "cover": "",
       "path": "kg-v2/games/g-6d78636f777872642d35387434756b6978743564.html",
       "bytes": 5766277
+    },
+    {
+      "id": "mxcppd1l-7d5sk7w5j57",
+      "title": "Đấu trường Kinh Thánh",
+      "ver": "",
+      "cats": [
+        "Game Kinh Thánh",
+        "Gameshow"
+      ],
+      "tags": [
+        "Thi đấu đồng đội"
+      ],
+      "description": "",
+      "fileName": "Đấu trường Kinh Thánh.html",
+      "cover": "kg-v2/covers/g-6d7863707064316c2d376435736b3777356a3537.jpg",
+      "path": "kg-v2/games/g-6d7863707064316c2d376435736b3777356a3537.html",
+      "bytes": 2191171
     }
   ],
   "files": [
@@ -165,6 +182,8 @@
     "kg-v2/games/g-6d786134746c34622d6d7676716f6533397a3263.html",
     "kg-v2/covers/g-6d786134746c34622d6d7676716f6533397a3263.jpg",
     "kg-v2/games/g-6d78636f777872642d35387434756b6978743564.html",
+    "kg-v2/games/g-6d7863707064316c2d376435736b3777356a3537.html",
+    "kg-v2/covers/g-6d7863707064316c2d376435736b3777356a3537.jpg",
     "kg-v2/assets/background.mp3"
   ]
 }
