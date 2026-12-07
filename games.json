@@ -1,0 +1,151 @@
+{
+  "format": "peter-giung-kho-game-v2",
+  "games": [
+    {
+      "id": "0",
+      "title": "Bắn bong bóng Giáng sinh",
+      "ver": "2.5",
+      "cats": [
+        "Game tương tác"
+      ],
+      "tags": [
+        "Giáng Sinh",
+        "Cuộc đời Chúa Giêsu",
+        "Vận động – Phản xạ"
+      ],
+      "description": "Nhanh tay, tinh mắt, chọn đúng mục tiêu.",
+      "fileName": "",
+      "cover": "kg-v2/covers/g-30.webp",
+      "path": "kg-v2/games/g-30.html",
+      "bytes": 1755734
+    },
+    {
+      "id": "1",
+      "title": "Hành trình về Bêlem",
+      "ver": "38.8",
+      "cats": [
+        "Game tương tác"
+      ],
+      "tags": [
+        "Giáng Sinh",
+        "Cuộc đời Chúa Giêsu",
+        "Tìm kho báu"
+      ],
+      "description": "Khám phá hành trình Giáng Sinh.",
+      "fileName": "",
+      "cover": "kg-v2/covers/g-31.webp",
+      "path": "kg-v2/games/g-31.html",
+      "bytes": 15192487
+    },
+    {
+      "id": "2",
+      "title": "Thắp sáng đêm Giáng sinh",
+      "ver": "2.6",
+      "cats": [
+        "Game tương tác"
+      ],
+      "tags": [
+        "Giáng Sinh",
+        "Cuộc đời Chúa Giêsu",
+        "Vận động – Phản xạ"
+      ],
+      "description": "Mang ánh sáng đến đêm Giáng Sinh.",
+      "fileName": "",
+      "cover": "kg-v2/covers/g-32.jpg",
+      "path": "kg-v2/games/g-32.html",
+      "bytes": 2836972
+    },
+    {
+      "id": "mxa4qt8s-eztf5ud9lj",
+      "title": "Chiếc hộp nhiệm màu",
+      "ver": "2.0",
+      "cats": [
+        "Game tương tác"
+      ],
+      "tags": [
+        "Giáng Sinh",
+        "Kinh nguyện – Cầu nguyện"
+      ],
+      "description": "",
+      "fileName": "Chiếc hộp nhiệm màu.html",
+      "cover": "",
+      "path": "kg-v2/games/g-6d786134717438732d657a7466357564396c6a.html",
+      "bytes": 30596
+    },
+    {
+      "id": "mxa4tebt-p0yr5d5nq",
+      "title": "Cá tốt cá xấu",
+      "ver": "5.8",
+      "cats": [
+        "Game Kinh Thánh",
+        "Game Giáo lý – Nhân bản"
+      ],
+      "tags": [
+        "Dụ ngôn và phép lạ",
+        "Nhân bản – Kỹ năng sống",
+        "Kéo thả – Phân loại"
+      ],
+      "description": "",
+      "fileName": "Cá tốt cá xấu.html",
+      "cover": "kg-v2/covers/g-6d786134746562742d703079723564356e71.jpg",
+      "path": "kg-v2/games/g-6d786134746562742d703079723564356e71.html",
+      "bytes": 2596695
+    },
+    {
+      "id": "mxa4tl4b-mvvqoe39z2c",
+      "title": "Ghép hình",
+      "ver": "2.7",
+      "cats": [
+        "Game Kinh Thánh",
+        "Game tương tác"
+      ],
+      "tags": [
+        "Đức Mẹ Maria",
+        "Ô chữ",
+        "Ghép hình",
+        "Hỏi đáp nhanh",
+        "Kéo thả – Phân loại"
+      ],
+      "description": "",
+      "fileName": "Ghép hình.html",
+      "cover": "kg-v2/covers/g-6d786134746c34622d6d7676716f6533397a3263.jpg",
+      "path": "kg-v2/games/g-6d786134746c34622d6d7676716f6533397a3263.html",
+      "bytes": 5561724
+    }
+  ],
+  "files": [
+    "kg-v2/assets/hero.webp",
+    "kg-v2/assets/church.webp",
+    "kg-v2/assets/ground.webp",
+    "kg-v2/assets/cat0.webp",
+    "kg-v2/assets/cat1.webp",
+    "kg-v2/assets/cat2.webp",
+    "kg-v2/assets/cat3.webp",
+    "kg-v2/assets/cat4.webp",
+    "kg-v2/assets/cat5.webp",
+    "kg-v2/assets/season0.webp",
+    "kg-v2/assets/season1.webp",
+    "kg-v2/assets/season2.webp",
+    "kg-v2/assets/season3.webp",
+    "kg-v2/assets/quick0.webp",
+    "kg-v2/assets/quick1.webp",
+    "kg-v2/assets/quick2.webp",
+    "kg-v2/assets/quick3.webp",
+    "kg-v2/assets/quick4.webp",
+    "kg-v2/assets/quick5.webp",
+    "kg-v2/assets/quick6.webp",
+    "kg-v2/assets/quick7.webp",
+    "kg-v2/games/g-30.html",
+    "kg-v2/covers/g-30.webp",
+    "kg-v2/games/g-31.html",
+    "kg-v2/covers/g-31.webp",
+    "kg-v2/games/g-32.html",
+    "kg-v2/covers/g-32.jpg",
+    "kg-v2/games/g-6d786134717438732d657a7466357564396c6a.html",
+    "kg-v2/games/g-6d786134746562742d703079723564356e71.html",
+    "kg-v2/covers/g-6d786134746562742d703079723564356e71.jpg",
+    "kg-v2/games/g-6d786134746c34622d6d7676716f6533397a3263.html",
+    "kg-v2/covers/g-6d786134746c34622d6d7676716f6533397a3263.jpg",
+    "kg-v2/assets/background.mp3"
+  ]
+}
