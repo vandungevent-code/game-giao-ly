@@ -96,22 +96,6 @@
       "bytes": 17378
     },
     {
-      "id": "mxfx94ml-z80zd3iobcd",
-      "title": "Triệu phú Nước trời_v1.0",
-      "ver": "",
-      "cats": [
-        "Gameshow"
-      ],
-      "tags": [
-        "Ô chữ"
-      ],
-      "description": "",
-      "fileName": "Triệu phú Nước trời_v1.0.html",
-      "cover": "kg-v2/covers/g-6d78667839346d6c2d7a38307a6433696f626364.jpg",
-      "path": "kg-v2/games/g-6d78667839346d6c2d7a38307a6433696f626364.html",
-      "bytes": 9302907
-    },
-    {
       "id": "mxfx9784-w6itmu1gig8",
       "title": "Triệu phú Nước trời_v2.0",
       "ver": "",
@@ -126,6 +110,22 @@
       "cover": "kg-v2/covers/g-6d786678393738342d773669746d753167696738.jpg",
       "path": "kg-v2/games/g-6d786678393738342d773669746d753167696738.html",
       "bytes": 9317849
+    },
+    {
+      "id": "mxfx94ml-z80zd3iobcd",
+      "title": "Triệu phú Nước trời_v1.0",
+      "ver": "",
+      "cats": [
+        "Gameshow"
+      ],
+      "tags": [
+        "Ô chữ"
+      ],
+      "description": "",
+      "fileName": "Triệu phú Nước trời_v1.0.html",
+      "cover": "kg-v2/covers/g-6d78667839346d6c2d7a38307a6433696f626364.jpg",
+      "path": "kg-v2/games/g-6d78667839346d6c2d7a38307a6433696f626364.html",
+      "bytes": 9302907
     },
     {
       "id": "mxcppd1l-7d5sk7w5j57",
@@ -163,6 +163,25 @@
       "bytes": 5766277
     },
     {
+      "id": "mxa4tebt-p0yr5d5nq",
+      "title": "Cá tốt cá xấu",
+      "ver": "5.8",
+      "cats": [
+        "Game Kinh Thánh",
+        "Game Giáo lý – Nhân bản"
+      ],
+      "tags": [
+        "Dụ ngôn và phép lạ",
+        "Nhân bản – Kỹ năng sống",
+        "Kéo thả – Phân loại"
+      ],
+      "description": "",
+      "fileName": "Cá tốt cá xấu.html",
+      "cover": "kg-v2/covers/g-6d786134746562742d703079723564356e71.jpg",
+      "path": "kg-v2/games/g-6d786134746562742d703079723564356e71.html",
+      "bytes": 2596695
+    },
+    {
       "id": "mxa4tl4b-mvvqoe39z2c",
       "title": "Ghép hình",
       "ver": "2.7",
@@ -184,23 +203,34 @@
       "bytes": 5561724
     },
     {
-      "id": "mxa4tebt-p0yr5d5nq",
-      "title": "Cá tốt cá xấu",
-      "ver": "5.8",
+      "id": "mxfx99tg-odq8hyi4rj",
+      "title": "Lấp đầy trái tim yêu thương",
+      "ver": "2.0",
       "cats": [
-        "Game Kinh Thánh",
-        "Game Giáo lý – Nhân bản"
+        "Game tương tác"
+      ],
+      "tags": [],
+      "description": "",
+      "fileName": "Lấp đầy trái tim yêu thương.html",
+      "cover": "",
+      "path": "kg-v2/games/g-6d786678393974672d6f64713868796934726a.html",
+      "bytes": 20471
+    },
+    {
+      "id": "mxfx9d4t-i7nkh4krecs",
+      "title": "Đại chiến ánh sáng",
+      "ver": "3.3",
+      "cats": [
+        "Game tương tác"
       ],
       "tags": [
-        "Dụ ngôn và phép lạ",
-        "Nhân bản – Kỹ năng sống",
-        "Kéo thả – Phân loại"
+        "Nhân bản – Kỹ năng sống"
       ],
       "description": "",
-      "fileName": "Cá tốt cá xấu.html",
-      "cover": "kg-v2/covers/g-6d786134746562742d703079723564356e71.jpg",
-      "path": "kg-v2/games/g-6d786134746562742d703079723564356e71.html",
-      "bytes": 2596695
+      "fileName": "Đại chiến ánh sáng.html",
+      "cover": "kg-v2/covers/g-6d786678396434742d69376e6b68346b72656373.jpg",
+      "path": "kg-v2/games/g-6d786678396434742d69376e6b68346b72656373.html",
+      "bytes": 98418
     },
     {
       "id": "mxfx9e6m-enqegbc7uta",
@@ -220,20 +250,6 @@
       "bytes": 38883
     },
     {
-      "id": "mxfx99tg-odq8hyi4rj",
-      "title": "Lấp đầy trái tim yêu thương",
-      "ver": "2.0",
-      "cats": [
-        "Game tương tác"
-      ],
-      "tags": [],
-      "description": "",
-      "fileName": "Lấp đầy trái tim yêu thương.html",
-      "cover": "",
-      "path": "kg-v2/games/g-6d786678393974672d6f64713868796934726a.html",
-      "bytes": 20471
-    },
-    {
       "id": "mxfx9c3t-o6lo9mqui7",
       "title": "Đường đua nhân đức",
       "ver": "4.1",
@@ -249,22 +265,6 @@
       "cover": "",
       "path": "kg-v2/games/g-6d786678396333742d6f366c6f396d71756937.html",
       "bytes": 42572
-    },
-    {
-      "id": "mxfx9d4t-i7nkh4krecs",
-      "title": "Đại chiến ánh sáng",
-      "ver": "3.3",
-      "cats": [
-        "Game tương tác"
-      ],
-      "tags": [
-        "Nhân bản – Kỹ năng sống"
-      ],
-      "description": "",
-      "fileName": "Đại chiến ánh sáng.html",
-      "cover": "kg-v2/covers/g-6d786678396434742d69376e6b68346b72656373.jpg",
-      "path": "kg-v2/games/g-6d786678396434742d69376e6b68346b72656373.html",
-      "bytes": 98418
     },
     {
       "id": "mxfy7aan-t3mdauqvmp",
@@ -287,6 +287,25 @@
       "bytes": 235392
     },
     {
+      "id": "mxfy7b3b-7rahzp48hso",
+      "title": "Con là muối cho đời",
+      "ver": "1.1",
+      "cats": [
+        "Game Kinh Thánh",
+        "Game Giáo lý – Nhân bản",
+        "Kiểm tra miệng"
+      ],
+      "tags": [
+        "Cuộc đời Chúa Giêsu",
+        "Hỏi đáp nhanh"
+      ],
+      "description": "",
+      "fileName": "Con là muối cho đời.html",
+      "cover": "",
+      "path": "kg-v2/games/g-6d786679376233622d377261687a70343868736f.html",
+      "bytes": 247577
+    },
+    {
       "id": "mxfy7apc-7drcnz0id6",
       "title": "Con là chiên yêu dấu",
       "ver": "",
@@ -305,25 +324,6 @@
       "cover": "",
       "path": "kg-v2/games/g-6d786679376170632d376472636e7a30696436.html",
       "bytes": 237003
-    },
-    {
-      "id": "mxfy7b3b-7rahzp48hso",
-      "title": "Con là muối cho đời",
-      "ver": "1.1",
-      "cats": [
-        "Game Kinh Thánh",
-        "Game Giáo lý – Nhân bản",
-        "Kiểm tra miệng"
-      ],
-      "tags": [
-        "Cuộc đời Chúa Giêsu",
-        "Hỏi đáp nhanh"
-      ],
-      "description": "",
-      "fileName": "Con là muối cho đời.html",
-      "cover": "",
-      "path": "kg-v2/games/g-6d786679376233622d377261687a70343868736f.html",
-      "bytes": 247577
     },
     {
       "id": "mxfx9fce-gucho4uffjn",
@@ -346,6 +346,20 @@
       "bytes": 291825
     },
     {
+      "id": "mxfx9h3l-dcq6hg4f61i",
+      "title": "Phi thuyền gọi tên",
+      "ver": "",
+      "cats": [
+        "Khác"
+      ],
+      "tags": [],
+      "description": "",
+      "fileName": "Phi thuyền gọi tên.html",
+      "cover": "kg-v2/covers/g-6d7866783968336c2d6463713668673466363169.jpg",
+      "path": "kg-v2/games/g-6d7866783968336c2d6463713668673466363169.html",
+      "bytes": 3841947
+    },
+    {
       "id": "mxfy7ci7-0upt8qc2augo",
       "title": "Mời con lên thuyền",
       "ver": "",
@@ -364,20 +378,6 @@
       "cover": "",
       "path": "kg-v2/games/g-6d786679376369372d30757074387163326175676f.html",
       "bytes": 209803
-    },
-    {
-      "id": "mxfx9h3l-dcq6hg4f61i",
-      "title": "Phi thuyền gọi tên",
-      "ver": "",
-      "cats": [
-        "Khác"
-      ],
-      "tags": [],
-      "description": "",
-      "fileName": "Phi thuyền gọi tên.html",
-      "cover": "kg-v2/covers/g-6d7866783968336c2d6463713668673466363169.jpg",
-      "path": "kg-v2/games/g-6d7866783968336c2d6463713668673466363169.html",
-      "bytes": 3841947
     },
     {
       "id": "mxfx9rvp-862jv1z964o",
@@ -462,30 +462,30 @@
     "kg-v2/games/g-6d78667839316e322d396c387762387062646573.html",
     "kg-v2/games/g-6d786678387868792d6d6d613365366f716f38.html",
     "kg-v2/games/g-6d78667839336f352d6a72717361337371656f61.html",
-    "kg-v2/games/g-6d78667839346d6c2d7a38307a6433696f626364.html",
-    "kg-v2/covers/g-6d78667839346d6c2d7a38307a6433696f626364.jpg",
     "kg-v2/games/g-6d786678393738342d773669746d753167696738.html",
     "kg-v2/covers/g-6d786678393738342d773669746d753167696738.jpg",
+    "kg-v2/games/g-6d78667839346d6c2d7a38307a6433696f626364.html",
+    "kg-v2/covers/g-6d78667839346d6c2d7a38307a6433696f626364.jpg",
     "kg-v2/games/g-6d7863707064316c2d376435736b3777356a3537.html",
     "kg-v2/covers/g-6d7863707064316c2d376435736b3777356a3537.jpg",
     "kg-v2/games/g-6d78636f777872642d35387434756b6978743564.html",
-    "kg-v2/games/g-6d786134746c34622d6d7676716f6533397a3263.html",
-    "kg-v2/covers/g-6d786134746c34622d6d7676716f6533397a3263.jpg",
     "kg-v2/games/g-6d786134746562742d703079723564356e71.html",
     "kg-v2/covers/g-6d786134746562742d703079723564356e71.jpg",
-    "kg-v2/games/g-6d7866783965366d2d656e716567626337757461.html",
+    "kg-v2/games/g-6d786134746c34622d6d7676716f6533397a3263.html",
+    "kg-v2/covers/g-6d786134746c34622d6d7676716f6533397a3263.jpg",
     "kg-v2/games/g-6d786678393974672d6f64713868796934726a.html",
-    "kg-v2/games/g-6d786678396333742d6f366c6f396d71756937.html",
     "kg-v2/games/g-6d786678396434742d69376e6b68346b72656373.html",
     "kg-v2/covers/g-6d786678396434742d69376e6b68346b72656373.jpg",
+    "kg-v2/games/g-6d7866783965366d2d656e716567626337757461.html",
+    "kg-v2/games/g-6d786678396333742d6f366c6f396d71756937.html",
     "kg-v2/games/g-6d7866793761616e2d74336d64617571766d70.html",
-    "kg-v2/games/g-6d786679376170632d376472636e7a30696436.html",
     "kg-v2/games/g-6d786679376233622d377261687a70343868736f.html",
+    "kg-v2/games/g-6d786679376170632d376472636e7a30696436.html",
     "kg-v2/games/g-6d786678396663652d677563686f347566666a6e.html",
     "kg-v2/covers/g-6d786678396663652d677563686f347566666a6e.jpg",
-    "kg-v2/games/g-6d786679376369372d30757074387163326175676f.html",
     "kg-v2/games/g-6d7866783968336c2d6463713668673466363169.html",
     "kg-v2/covers/g-6d7866783968336c2d6463713668673466363169.jpg",
+    "kg-v2/games/g-6d786679376369372d30757074387163326175676f.html",
     "kg-v2/games/g-6d786678397276702d3836326a76317a3936346f.html",
     "kg-v2/covers/g-6d786678397276702d3836326a76317a3936346f.jpg",
     "kg-v2/games/g-32.html",
