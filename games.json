@@ -19,25 +19,6 @@
       "bytes": 30596
     },
     {
-      "id": "mxfx8zk3-bzku6eacdqa",
-      "title": "Đi tìm hài nhi Giê-su",
-      "ver": "",
-      "cats": [
-        "Game Kinh Thánh"
-      ],
-      "tags": [
-        "Mùa Vọng",
-        "Giáng Sinh",
-        "Cuộc đời Chúa Giêsu",
-        "Ô chữ"
-      ],
-      "description": "",
-      "fileName": "Đi tìm hài nhi Giê-su.html",
-      "cover": "kg-v2/covers/g-6d786678387a6b332d627a6b7536656163647161.jpg",
-      "path": "kg-v2/games/g-6d786678387a6b332d627a6b7536656163647161.html",
-      "bytes": 8491004
-    },
-    {
       "id": "mxfx91n2-9l8wb8pbdes",
       "title": "Kho báu Nước Trời",
       "ver": "4.0",
@@ -432,6 +413,27 @@
       "cover": "kg-v2/covers/g-31.webp",
       "path": "kg-v2/games/g-31.html",
       "bytes": 15192487
+    },
+    {
+      "id": "mxho7c5e-j95do04e4ie",
+      "title": "Đi tìm hài nhi Giesu_v2,0",
+      "ver": "2",
+      "cats": [
+        "Game Kinh Thánh",
+        "Game Giáo lý – Nhân bản",
+        "Game tương tác"
+      ],
+      "tags": [
+        "Mùa Vọng",
+        "Giáng Sinh",
+        "Cuộc đời Chúa Giêsu",
+        "Ô chữ"
+      ],
+      "description": "",
+      "fileName": "Đi tìm hài nhi Giesu_v2,0.html",
+      "cover": "kg-v2/covers/g-6d78686f376335652d6a3935646f303465346965.jpg",
+      "path": "kg-v2/games/g-6d78686f376335652d6a3935646f303465346965.html",
+      "bytes": 8277202
     }
   ],
   "files": [
@@ -457,8 +459,6 @@
     "kg-v2/assets/quick6.webp",
     "kg-v2/assets/quick7.webp",
     "kg-v2/games/g-6d786134717438732d657a7466357564396c6a.html",
-    "kg-v2/games/g-6d786678387a6b332d627a6b7536656163647161.html",
-    "kg-v2/covers/g-6d786678387a6b332d627a6b7536656163647161.jpg",
     "kg-v2/games/g-6d78667839316e322d396c387762387062646573.html",
     "kg-v2/games/g-6d786678387868792d6d6d613365366f716f38.html",
     "kg-v2/games/g-6d78667839336f352d6a72717361337371656f61.html",
@@ -492,6 +492,8 @@
     "kg-v2/covers/g-32.jpg",
     "kg-v2/games/g-31.html",
     "kg-v2/covers/g-31.webp",
+    "kg-v2/games/g-6d78686f376335652d6a3935646f303465346965.html",
+    "kg-v2/covers/g-6d78686f376335652d6a3935646f303465346965.jpg",
     "kg-v2/assets/background.mp3"
   ]
 }
